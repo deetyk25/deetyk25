@@ -1,6 +1,6 @@
 Hey, I’m Deetya!
 
-- 💡 **Interested in:** software engineering, distributed systems, machine learning, mobile and web development, and biotechnology
+- 💡 **Interested in:** software engineering, distributed systems, and machine learning
 - ✉️ **Email:** deetyk@uw.edu
 - 🤝 **LinkedIn:** www.linkedin.com/in/deetya-kamat
 - 🌐 **Website:** coming soon...
